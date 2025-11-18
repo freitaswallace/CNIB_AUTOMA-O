@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "ONR Downloader Automatizado",
-  "version": "2.0.0",
-  "description": "Automatiza o download de certidões do site ONR, renomeando o arquivo com Nome, CPF e Data. Versão otimizada com MutationObserver.",
+  "version": "3.0.0",
+  "description": "Automatiza o download de certidões do site ONR com três opções de timeout (10s, 30s, 60s) para diferentes velocidades de site.",
   "permissions": [
     "activeTab",
     "scripting",

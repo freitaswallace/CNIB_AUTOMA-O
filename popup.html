@@ -8,8 +8,21 @@
 <body>
     <div class="container">
         <h3>ONR Downloader</h3>
-        <p>Clique abaixo para iniciar a extração e o download da certidão.</p>
-        <button id="startButton">Iniciar Automação</button>
+        <p>Escolha o tipo de site de acordo com a velocidade de carregamento:</p>
+        <div class="button-group">
+            <button id="fastButton" class="speed-button fast" data-timeout="10000">
+                🚀 Site Rápido
+                <span class="timeout-info">Timeout: 10s</span>
+            </button>
+            <button id="moderateButton" class="speed-button moderate" data-timeout="30000">
+                ⚡ Site Moderado
+                <span class="timeout-info">Timeout: 30s</span>
+            </button>
+            <button id="slowButton" class="speed-button slow" data-timeout="60000">
+                🐢 Site Lento
+                <span class="timeout-info">Timeout: 60s</span>
+            </button>
+        </div>
         <div id="statusMessage"></div>
     </div>
     <script src="popup.js"></script>
