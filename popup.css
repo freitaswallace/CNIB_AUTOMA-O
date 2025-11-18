@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    width: 280px;
+    padding: 10px;
+    text-align: center;
+    background-color: #f4f4f9;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h3 {
+    color: #333;
+    margin-top: 0;
+}
+
+p {
+    font-size: 14px;
+    color: #555;
+}
+
+#startButton {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+#startButton:hover {
+    background-color: #0056b3;
+}
+
+#startButton:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+#statusMessage {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    min-height: 20px;
+}
+
+.success {
+    color: #28a745;
+}
+
+.error {
+    color: #dc3545;
+}

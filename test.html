@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Página de Teste para Extensão ONR</title>
+</head>
+<body>
+    <h1>Simulação da Página de Consulta</h1>
+    <p>Use esta página para testar a extração de dados da extensão.</p>
+    
+    <div>
+        <label id="lblDocumentNumber" class="fw-bold t-4 b-2 form-input-title">CPF/CNPJ:370.722.778-20</label>
+    </div>
+    <br>
+    <div>
+        <label id="lblName" class="fw-bold t-4 b-2 form-input-title">Nome/Razão Social:  PAULO SERGIO DOS SANTOS</label>
+    </div>
+    <br>
+    <div>
+        <a id="hpkPrint" target="_blank" class="btn btn-primary" href="javascript:alert('Link de impressão clicado!');">Imprimir</a>
+    </div>
+
+    <p style="margin-top: 20px; font-style: italic;">
+        Para testar, modifique o "host_permissions" no manifest.json para incluir "file:///*", recarregue a extensão, abra este arquivo no Chrome e clique em 'Iniciar Automação'.
+    </p>
+
+</body>
+</html>
