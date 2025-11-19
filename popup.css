@@ -1,117 +1,127 @@
 body {
     margin: 0;
     padding: 0;
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    min-width: 350px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: #f8f9fa;
+    min-width: 380px;
 }
 
 .container {
-    padding: 20px;
-    color: #fff;
+    padding: 24px;
+    background: #ffffff;
 }
 
 h3 {
-    margin: 0 0 10px 0;
-    font-size: 24px;
+    margin: 0 0 8px 0;
+    font-size: 22px;
     font-weight: 600;
     text-align: center;
-    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    color: #1a1a1a;
+    letter-spacing: -0.5px;
 }
 
 p {
-    margin: 0 0 20px 0;
+    margin: 0 0 24px 0;
     text-align: center;
-    font-size: 14px;
-    opacity: 0.95;
+    font-size: 13px;
+    color: #6c757d;
+    line-height: 1.5;
 }
 
 .button-group {
     display: flex;
     flex-direction: column;
-    gap: 12px;
-    margin-bottom: 15px;
+    gap: 10px;
+    margin-bottom: 16px;
 }
 
 .speed-button {
-    padding: 15px 20px;
-    font-size: 16px;
-    font-weight: 600;
-    border: none;
-    border-radius: 10px;
+    padding: 16px 20px;
+    font-size: 15px;
+    font-weight: 500;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
     cursor: pointer;
-    transition: all 0.3s ease;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: all 0.2s ease;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 5px;
+    gap: 4px;
+    background: #ffffff;
+    color: #495057;
     position: relative;
-    overflow: hidden;
-}
-
-.speed-button::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: -100%;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
-    transition: left 0.5s;
-}
-
-.speed-button:hover::before {
-    left: 100%;
 }
 
 .speed-button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    border-color: #495057;
+    background: #f8f9fa;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 .speed-button:active {
     transform: translateY(0);
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
 }
 
 .speed-button:disabled {
-    opacity: 0.6;
+    opacity: 0.5;
     cursor: not-allowed;
     transform: none;
+    border-color: #e9ecef;
+    background: #f8f9fa;
 }
 
+.speed-button:disabled:hover {
+    border-color: #e9ecef;
+    background: #f8f9fa;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Indicadores visuais discretos para cada tipo */
 .speed-button.fast {
-    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
-    color: #fff;
+    border-left: 4px solid #6c757d;
+}
+
+.speed-button.fast:hover {
+    border-left-color: #495057;
 }
 
 .speed-button.moderate {
-    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
-    color: #fff;
+    border-left: 4px solid #adb5bd;
+}
+
+.speed-button.moderate:hover {
+    border-left-color: #6c757d;
 }
 
 .speed-button.slow {
-    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
-    color: #fff;
+    border-left: 4px solid #ced4da;
+}
+
+.speed-button.slow:hover {
+    border-left-color: #adb5bd;
 }
 
 .timeout-info {
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 400;
-    opacity: 0.9;
+    color: #868e96;
 }
 
 #statusMessage {
-    min-height: 40px;
-    padding: 10px;
+    min-height: 50px;
+    padding: 12px 16px;
     text-align: center;
     font-size: 13px;
-    border-radius: 8px;
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px);
-    margin-top: 10px;
+    border-radius: 6px;
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    margin-top: 12px;
     word-wrap: break-word;
+    color: #495057;
+    line-height: 1.5;
 }
 
 #statusMessage:empty {
@@ -119,11 +129,13 @@ p {
 }
 
 #statusMessage.success {
-    background: rgba(56, 239, 125, 0.2);
-    border: 1px solid rgba(56, 239, 125, 0.5);
+    background: #f1f3f5;
+    border-color: #495057;
+    color: #212529;
 }
 
 #statusMessage.error {
-    background: rgba(245, 87, 108, 0.2);
-    border: 1px solid rgba(245, 87, 108, 0.5);
+    background: #f8f9fa;
+    border-color: #adb5bd;
+    color: #495057;
 }
